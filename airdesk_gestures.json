@@ -1,0 +1,58 @@
+{
+  "_version": 2,
+  "global": {
+    "ROCK": "act:mode_switcher",
+    "BOTH_OPEN": "act:mode_switcher"
+  },
+  "meeting": {
+    "FIST": "act:mute_mic",
+    "PEACE": "act:toggle_video",
+    "OPEN": "act:raise_hand",
+    "THREE": "act:screenshot",
+    "THUMBS_UP": "act:next_window",
+    "THUMBS_DOWN": "act:prev_window",
+    "SWIPE_LEFT": "act:desktop_next",
+    "SWIPE_RIGHT": "act:desktop_prev",
+    "POINT": "act:toggle_keyboard",
+    "ROCK": "run:calc"
+  },
+  "study": {
+    "THUMBS_UP": "act:pomodoro_toggle",
+    "THUMBS_DOWN": "act:pomodoro_skip",
+    "FIST": "act:pomodoro_reset",
+    "PEACE": "act:break_now",
+    "OPEN": "act:dismiss_alert",
+    "POINT": "act:viewer_autorotate"
+  },
+  "reading": {
+    "THUMBS_UP": "act:page_next",
+    "THUMBS_DOWN": "act:page_prev",
+    "SWIPE_LEFT": "act:page_next",
+    "SWIPE_RIGHT": "act:page_prev",
+    "SWIPE_UP": "act:page_down",
+    "SWIPE_DOWN": "act:page_up",
+    "PEACE": "key:home",
+    "THREE": "key:end"
+  },
+  "presenter": {
+    "SWIPE_LEFT": "key:right",
+    "SWIPE_RIGHT": "key:left",
+    "OPEN": "act:clear_ink",
+    "THUMBS_DOWN": "act:undo_ink",
+    "THUMBS_UP": "act:save_annotation",
+    "PINCH": "act:export_pdf"
+  },
+  "access": {
+    "PEACE": "act:right_click",
+    "FIST": "act:toggle_keyboard",
+    "THREE": "act:double_click",
+    "THUMBS_UP": "act:scroll_up",
+    "THUMBS_DOWN": "act:scroll_down"
+  },
+  "viewer": {
+    "THUMBS_UP": "act:viewer_next",
+    "THUMBS_DOWN": "act:viewer_prev",
+    "THREE": "act:viewer_reset",
+    "PEACE": "act:viewer_autorotate"
+  }
+}

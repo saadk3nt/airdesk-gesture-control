@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+AirDesk.apk
+airdesk_previous.py
+*_report.txt
+airdesk_data/annotations/
+airdesk_data/notes.txt
